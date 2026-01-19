@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files
+*.npy
+*.npz
+data/
+module1/data/
+
+# Generated images
+samples/
+*.png
+
+# MNIST raw files
+*.gz
